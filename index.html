@@ -30,7 +30,7 @@
       <div class="hero-left">
 <div class="hero-badge">
           <span class="badge-dot"></span>
-          Open for opportunities
+          Available for opportunities
         </div>
         <h1 class="hero-name">
           <span class="name-line">Manya</span>
@@ -38,10 +38,10 @@
         </h1>
         <p class="hero-role">Backend Engineer · Distributed Systems · AI Systems</p>
         <p class="hero-desc">
-          Backend engineer at Adobe designing and owning production systems at scale —
-          event-driven Kafka pipelines, high-throughput REST/GraphQL APIs, and distributed
-          services handling 800K+ RPM across Acrobat. Two years delivering reliable
-          backend infrastructure for tens of millions of users.
+          Designing distributed systems, AI-powered platforms, and cloud infrastructure at scale.
+          2+ years at Adobe delivering high-throughput backend services — Kafka pipelines,
+          GraphQL APIs, and core infrastructure across Acrobat's Document Cloud for tens of
+          millions of users worldwide.
         </p>
         <div class="hero-actions">
           <a href="#experience" class="btn-primary">
@@ -91,7 +91,7 @@
           </div>
           <div>
             <div class="company-name">Adobe Systems</div>
-            <div class="company-role">Member of Technical Staff 2</div>
+            <div class="company-role">Software Development Engineer 2</div>
           </div>
           <div class="company-status">
             <span class="status-dot"></span> Current
@@ -127,15 +127,15 @@
               </div>
               <span class="tc-period">Jan 2026 – Present</span>
             </div>
-            <h3 class="tc-role">Member of Technical Staff 2</h3>
+            <h3 class="tc-role">Software Development Engineer 2</h3>
             <ul class="tc-bullets">
-              <li>Engineered production APIs for Acrobat's <strong>AI content creation service</strong>, supporting PDF-to-presentation, podcast, and audio-note workflows; the service handled <mark>100K+ RPM</mark> at <mark>144ms P95 latency</mark> through structured logging, retries, and latency-focused API design.</li>
-              <li>Profiled latency bottlenecks in Acrobat's collaboration APIs, validated upstream alternative through a structured POC, and re-architected the data-fetch layer using <strong>parallel GraphQL aggregation </strong> and asynchronous API calls, reducing P99 latency by <mark>70%</mark>.</li>
-              <li>Built an <strong>executable API documentation platform</strong> for <mark>6+ backend services</mark> using OpenAPI/Swagger spec — enabling in-place API browsing, execution, and response validation; extended the platform with an <strong>MCP server</strong> for LLM-driven natural language invocation of backend API workflows through CLI tooling.</li>
-              <li>Integrated a <strong> YAML schema validation </strong> step into the CI/CD build pipeline — running automated field-level checks on every PR to catch field-level config defects, preventing recurring production incidents.</li>
+              <li>Developed a <strong>Spring Boot-based Java microservice</strong> for <strong>Acrobat PDF Spaces</strong>, managing lifecycle of AI-generated assets including podcast and presentation, sustaining <mark>100K+ RPM</mark> with <mark>P75 latency of ~144ms</mark>.</li>
+              <li>Engineered a <strong>multi-agent AI system</strong> automating Acrobat's API onboarding SDLC — ingesting API specs to handle schema integration, code review, and automated test updates, reducing developer effort from <mark>3 days to &lt; 30 minutes</mark>.</li>
+              <li>Re-designed the data layer for Acrobat's <strong>Collaboration Service</strong> using <strong>parallel GraphQL aggregation</strong>, eliminating sequential dependency bottlenecks and reducing <mark>P75 latency by 70%</mark>.</li>
+              <li>Led <strong>Redis to Valkey migration</strong> across Document Cloud services for data caching, improving latency by <mark>20%</mark>, while reducing infrastructure costs by <mark>90%</mark> across all workflows.</li>
             </ul>
             <div class="tc-tags">
-              <span>Spring Boot</span><span>GraphQL</span><span>OpenAPI</span><span>MCP</span><span>GitHub Actions</span><span>Grafana</span><span>Splunk</span><span>Python</span>
+              <span>Spring Boot</span><span>Java</span><span>GraphQL</span><span>Multi-agent</span><span>Valkey</span><span>Redis</span><span>Microservices</span>
             </div>
           </div>
         </div>
@@ -150,15 +150,16 @@
               </div>
               <span class="tc-period">Jul 2024 – Dec 2025</span>
             </div>
-            <h3 class="tc-role">Member of Technical Staff 1</h3>
+            <h3 class="tc-role">Software Development Engineer 1</h3>
             <ul class="tc-bullets">
-              <li>Designed and implemented a real-time <strong>event-driven activity service</strong> for Acrobat — consumed collaboration events (views, shares, comments, replies) from Kafka topics, built parallel workers orchestration, and engineered DynamoDB ingestion with <strong>LSI/GSI schema design</strong> for efficient access patterns; system serves <mark>2M+ users</mark> across Acrobat's collaboration surface.</li>
-              <li>Owned Acrobat's central content discovery service at <mark>800K+ RPM</mark> — the unified API entry point for DC and GenAI surfaces; built <strong>Grafana and Splunk observability dashboards</strong> used for incident triage, migrated <mark>300+ feature flags with zero downtime</mark>, and led cross-team API onboarding; recognized with <strong>Adobe Spot Award</strong> for sustained delivery and cross-team execution.</li>
-              <li>Evaluated <strong>Valkey</strong> as an open-source Redis replacement — designed and ran a structured latency and throughput benchmarking POC, led the production migration across multiple services, and implemented a <strong>cache eviction strategy</strong> for high-frequency response fields to reduce upstream service load; reduced infrastructure costs by <mark>90%</mark> while maintaining all latency SLAs.</li>
-              <li>Streamlined multi-step API regression validation across deployments by designing and building an internal tool — automated response capture, dynamic field normalization, and diff comparison into a single workflow, reducing validation time from 20 minutes to under 4 minutes per deployment — an <mark>85% reduction</mark>.</li>
+              <li>Owned Acrobat's <strong>Content Discovery Service</strong> processing <mark>800K+ RPM</mark>, and aggregating <mark>100+ APIs</mark> across Document Cloud; improved service reliability through strategic caching and led a <strong>Java version upgrade</strong>. Recognized with a <strong>Spot Award</strong> for caching optimizations.</li>
+              <li>Implemented <strong>parallel worker orchestration</strong> and <strong>DynamoDB ingestion layer</strong> for real-time activity service using event-driven architecture, consuming events from Kafka pipelines to support low-latency processing for <mark>2M+ users</mark>.</li>
+              <li>Designed and launched an <strong>MCP-powered API platform</strong> enabling natural language access to <mark>6+ backend services</mark>, providing orchestration, tool discovery, and workflow execution capabilities for engineering teams.</li>
+              <li>Built an automated <strong>API regression validation</strong> framework, integrated into CI/CD workflows via <strong>GitHub Actions</strong>, reducing deployment validation time by <mark>80%</mark>.</li>
+              <li>Instrumented DC services using <strong>OpenTelemetry</strong>, <strong>Grafana</strong>, <strong>Splunk</strong> and <strong>New Relic</strong> for distributed tracing, monitoring, and observability.</li>
             </ul>
             <div class="tc-tags">
-              <span>Java</span><span>Spring Boot</span><span>Kafka</span><span>DynamoDB</span><span>Redis</span><span>Valkey</span><span>Grafana</span><span>Splunk</span><span>On-call</span><span>Microservices</span>
+              <span>Java</span><span>Spring Boot</span><span>Kafka</span><span>DynamoDB</span><span>MCP</span><span>GitHub Actions</span><span>OpenTelemetry</span><span>Grafana</span><span>Splunk</span><span>New Relic</span>
             </div>
           </div>
         </div>
@@ -186,7 +187,7 @@
           <div class="timeline-card">
             <div class="tc-top">
               <span class="tc-company">Adobe Systems</span>
-              <span class="tc-period">May 2023 – Jul 2023</span>
+              <span class="tc-period">May 2023 – Aug 2023</span>
             </div>
             <h3 class="tc-role">Product Intern</h3>
             <ul class="tc-bullets">
@@ -226,22 +227,23 @@
           <h3>Backend</h3>
           <div class="skill-pills">
             <span>Spring Boot</span><span>FastAPI</span><span>Kafka</span>
-            <span>GraphQL</span><span>REST</span><span>Microservices</span>
+            <span>GraphQL</span><span>REST</span><span>Microservices</span><span>React</span>
           </div>
         </div>
         <div class="skill-block reveal">
           <div class="skill-block-icon">☁</div>
           <h3>Infrastructure</h3>
           <div class="skill-pills">
-            <span>AWS</span><span>Docker</span><span>Kubernetes</span>
-            <span>DynamoDB</span><span>PostgreSQL</span><span>Redis</span><span>Grafana</span><span>Splunk</span>
+            <span>AWS</span><span>Azure</span><span>Docker</span><span>Kubernetes</span>
+            <span>DynamoDB</span><span>PostgreSQL</span><span>Redis</span><span>OpenSearch</span>
+            <span>OpenTelemetry</span><span>Grafana</span><span>Splunk</span><span>New Relic</span>
           </div>
         </div>
         <div class="skill-block reveal">
           <div class="skill-block-icon">✦</div>
           <h3>AI & LLM</h3>
           <div class="skill-pills ai">
-            <span>RAG</span><span>MCP</span><span>LangGraph</span><span>Qdrant</span>
+            <span>LLM</span><span>RAG</span><span>Multi-Agent Systems</span><span>MCP</span><span>LangGraph</span><span>Qdrant</span>
           </div>
         </div>
       </div>
